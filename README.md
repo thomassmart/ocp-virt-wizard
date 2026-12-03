@@ -35,4 +35,4 @@ npm test
 npm run build
 ```
 
-Images publish from GitHub Actions to [`quay.io/tomsmart42/ocp-virt-wizard`](https://quay.io/repository/tomsmart42/ocp-virt-wizard) on pushes to `main` and on git tags (`latest`, short SHA, and tag name).
+Images publish from GitHub Actions to [`quay.io/tomsmart42/ocp-virt-wizard`](https://quay.io/repository/tomsmart42/ocp-virt-wizard) on pushes to `main` and on git tags (`latest`, short SHA, and tag name). Multi-arch: `linux/amd64` and `linux/arm64`.
