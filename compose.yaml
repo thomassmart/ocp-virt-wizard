@@ -1,0 +1,15 @@
+services:
+  planner:
+    build:
+      context: .
+      dockerfile: Containerfile
+    image: localhost/ocp-virt-wizard:latest
+    ports:
+      - "8080:8080"
+    environment:
+      DATA_DIR: /data
+      PORT: "8080"
+    volumes:
+      # Bind mount today; swap for a PVC in OpenShift later
+      - ./data:/data:Z
+    restart: unless-stopped
