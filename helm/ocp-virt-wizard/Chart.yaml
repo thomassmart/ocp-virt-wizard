@@ -1,0 +1,6 @@
+apiVersion: v2
+name: ocp-virt-wizard
+description: OpenShift Virt Wizard — PatternFly planner for bare-metal OpenShift Virtualization engagements
+type: application
+version: 0.1.0
+appVersion: "latest"

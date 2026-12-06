@@ -1,0 +1,38 @@
+image:
+  repository: quay.io/tomsmart42/ocp-virt-wizard
+  tag: latest
+  pullPolicy: Always
+
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: true
+  automount: false
+  name: ""
+
+persistence:
+  size: 1Gi
+  # Leave empty to use the cluster default StorageClass.
+  storageClass: ""
+  accessMode: ReadWriteOnce
+
+service:
+  type: ClusterIP
+  port: 8080
+
+route:
+  enabled: true
+  # Leave empty for a router-assigned hostname.
+  host: ""
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 256Mi
+  limits:
+    cpu: "1"
+    memory: 512Mi
